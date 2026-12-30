@@ -1,0 +1,44 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Model Files
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.onnx
+
+# Generated Datasets
+*.csv
+*.xlsx
+
+# Generated Images and Outputs
+*.jpeg
+*.jpg
+*.png
+*.svg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+*.tmp
+*.bak
